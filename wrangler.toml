@@ -1,0 +1,15 @@
+name = "flagpilot"
+main = "src/index.ts"
+compatibility_date = "2026-11-25"
+
+[vars]
+FLAGSMITH_PROJECT_ID = "53983"
+DEMO_FLAG_NAME = "checkout_copy_test"
+APPROVER_NAME = "calvin"
+
+[[kv_namespaces]]
+binding = "FLAGPILOT_KV"
+id = "0d9dd507517343dcb6aa58f573468969"
+
+[triggers]
+crons = ["*/5 * * * *"]
